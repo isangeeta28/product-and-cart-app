@@ -1,0 +1,67 @@
+{
+  "@@locale": "en",
+  "appName": "Mini E-Commerce",
+  "homeTitle": "Products",
+  "cartTitle": "Cart",
+  "productDetailTitle": "Product Details",
+  "searchHint": "Search products...",
+  "addToCart": "Add to Cart",
+  "removeFromCart": "Remove from Cart",
+  "quantity": "Quantity",
+  "price": "Price",
+  "total": "Total",
+  "subtotal": "Subtotal",
+  "checkout": "Proceed to Checkout",
+  "clearCart": "Clear Cart",
+  "startShopping": "Start Shopping",
+  "yourCartIsEmpty": "Your cart is empty",
+  "emptyCartMessage": "Add some products to your cart to get started",
+  "cartSummary": "Cart Summary",
+  "items": "items",
+  "item": "item",
+  "removeItem": "Remove Item",
+  "removeItemMessage": "Remove \"{productTitle}\" from your cart?",
+  "@removeItemMessage": {
+    "placeholders": {
+      "productTitle": {
+        "type": "String"
+      }
+    }
+  },
+  "clearCartMessage": "Are you sure you want to remove all items from your cart?",
+  "checkoutMessage": "Checkout functionality is coming soon! Stay tuned for updates.",
+  "cancel": "Cancel",
+  "clear": "Clear",
+  "remove": "Remove",
+  "ok": "OK",
+  "retry": "Retry",
+  "somethingWentWrong": "Something went wrong",
+  "networkError": "Network error. Please check your connection.",
+  "generalError": "Something went wrong. Please try again.",
+  "noProductsAvailable": "No products available.",
+  "productAddedToCart": "Product added to cart!",
+  "productRemovedFromCart": "Product removed from cart!",
+  "loading": "Loading...",
+  "error": "Error",
+  "unknownState": "Unknown state",
+  "initialStateLoading": "Initial state - loading cart...",
+  "loadingCart": "Loading cart...",
+  "cartHasItems": "Cart has {itemCount} items",
+  "@cartHasItems": {
+    "placeholders": {
+      "itemCount": {
+        "type": "int"
+      }
+    }
+  },
+  "language": "Language",
+  "english": "English",
+  "hindi": "Hindi",
+  "settings": "Settings",
+  "theme": "Theme",
+  "light": "Light",
+  "dark": "Dark",
+  "system": "System",
+  "description": "Description",
+  "viewCart": "View Cart"
+} 
